@@ -79,9 +79,9 @@ class MAX31328
         */
         typedef enum {
             SQW_OUT_FREQ_1HZ   = 0,  // 1Hz
-            SQW_OUT_FREQ_4KHZ  = 1,  // 4.098kHz
-            SQW_OUT_FREQ_8KHZ  = 2,  // 8.192kHz
-            SQW_OUT_FREQ_32KHZ = 3,  // 32.768kHz
+            SQW_OUT_FREQ_1KHZ  = 1,  // 1.024kHz
+            SQW_OUT_FREQ_4KHZ  = 2,  // 4.096kHz
+            SQW_OUT_FREQ_8KHZ  = 3,  // 8.192kHz
         } sqw_out_freq_t;
 
          typedef union {
